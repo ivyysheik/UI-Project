@@ -1,0 +1,2534 @@
+fileFormatVersion: 2
+guid: 383a52594fc46094caac2d98def3555d
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fire sprite sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11298
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5d60a7ef1e66274cb86c332b599a96f
+      internalID: 290190836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_1
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 11298
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 538e5e7611083d9479c453db08fe7a93
+      internalID: 993605579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 11298
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5882cb6aa275c94e9115ea710644d86
+      internalID: 429930641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_3
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 11298
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fb561621a2fed2489b848d948b5a2c8
+      internalID: 1668714922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_4
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 11298
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1c1fa6afe280fc4fa142a0bb8d6b858
+      internalID: 2000181685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10760
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 862c811c6ffa9274aa74f4409447d46d
+      internalID: 1847799765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_6
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 10760
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be5cb65a6cb09fe4f8f552f00ba66df0
+      internalID: 1465071458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 10760
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 477ece375f4f5474fbda056407d26cfe
+      internalID: 1388676618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_8
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 10760
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04b355474c2a5fc45b98717f604e379c
+      internalID: 147302027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_9
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 10760
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69f0e1ad1d6995a4db8d62f0b3cdb7f6
+      internalID: -765889763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10222
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 693e00f8cbbf15948a7890ac7d3690c9
+      internalID: 1219505469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_11
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 10222
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cec1d5be019806478efae2182a4eb51
+      internalID: 2088197839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 10222
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b18f91f37c0cbb341bb04a92471c2fea
+      internalID: 536115201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_13
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 10222
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50b9a7bdaa75aca4c80e2b6d5e283375
+      internalID: -706252446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_14
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 10222
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 994b19ec81183e64cbafdba55e70b678
+      internalID: 1124214692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9684
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5650b309c58d52141bcf111b9f2ddc20
+      internalID: 1246120497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_16
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 9684
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bc512e129246ca4bb15f71412bf5112
+      internalID: 977947411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 9684
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf9dcbb552508aa44b7838a9ef99c00f
+      internalID: 1468501267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_18
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 9684
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc6f4fd24205eaf4a8d3ffff94ac1e6e
+      internalID: 593531496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_19
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 9684
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c58fc2dde137594f986f4c4672ef4ad
+      internalID: 669734221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9146
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d004a877f23292e4d8d71cce33518c68
+      internalID: -1326213548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_21
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 9146
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 933e47bcedb6a7e40b8e2582dfbca575
+      internalID: 1828554878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 9146
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1de94d6d5296a9d469c9714be54b64d1
+      internalID: -1156992600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_23
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 9146
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f23a258640d506d49a86dcf1fa71133c
+      internalID: -1242665531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_24
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 9146
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f08d7bd8055d15419ace8320b8be3be
+      internalID: 2026078920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8608
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 725d1f7e17c990f4cba6766b6bc141bc
+      internalID: -658460016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_26
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 8608
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b285a446b970f54eb57d0d670436b88
+      internalID: -1497671025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 8608
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 019ee976c8531c34abc08e552de0e654
+      internalID: 28617420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_28
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 8608
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35ffae24b42f0cc4791234b1da6410ea
+      internalID: 110121394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_29
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 8608
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 141f7cc156bcffe4280522d8674f50be
+      internalID: -270222860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8070
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01aa4578f93179148b990a9bdb3eb6df
+      internalID: 266836674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_31
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 8070
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0578b272faa32744bad610bd61af6546
+      internalID: -2080117330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 8070
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35c76c3397003dd4192d0ca922290c3d
+      internalID: -1490024167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_33
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 8070
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 132d03dd65033694da218e4e04840854
+      internalID: -301676070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_34
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 8070
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee0e812a785970041949f22d3e20e424
+      internalID: -1704052929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7532
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1e78100415e4e64598e1e4c35f0134b
+      internalID: 684988991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_36
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 7532
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e605a91a293b5e419d4173dccf80d08
+      internalID: 1726344502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_37
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 7532
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0755c30e6505498478961865555957ef
+      internalID: -925506624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_38
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 7532
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f13c22614d4a9b34bb8378838d5e0049
+      internalID: -2112590472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_39
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 7532
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df4957b4db243b9448f81f295f91a0f7
+      internalID: 1200425253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6994
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d98b14f821db7b48bedd3b7d45e3342
+      internalID: 902460958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_41
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 6994
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af5a496f8335cf1469c10f22b3b07057
+      internalID: 1114207679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_42
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 6994
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a037bca9cb150774eafa9ecf35c4b879
+      internalID: -288535877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_43
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 6994
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83a6a03cd88c2204c9f364649a9a8db4
+      internalID: -490751296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_44
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 6994
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80c17757faa78de439107609743cb138
+      internalID: -87536593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6456
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd9823fb6b025304187421cdbcea9b56
+      internalID: -721156740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_46
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 6456
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 413357828f5f58742a313d7eabc1a791
+      internalID: -1611953108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 6456
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a820118809d403479eac47976c6b559
+      internalID: -1634871875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_48
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 6456
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfdfd8abd6b523a4b9a9190f34968533
+      internalID: -1487032080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_49
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 6456
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61c7fb2957ceefd4993abc8db98ef89f
+      internalID: -213562779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5918
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b99ce52ed4b424642967443f880f10aa
+      internalID: 441591184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_51
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 5918
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2c3ff2ad665e9a49b57a20a1d328424
+      internalID: -398459387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_52
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 5918
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab04a929efce88b4396110338c27b168
+      internalID: -119695861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_53
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 5918
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b715b992644355d44bd8b59fd44f1307
+      internalID: 696589456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_54
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 5918
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aee29aafbb837f347aa69970848ae5ea
+      internalID: 230427506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5380
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72337f936dcd2d14bae7597a2c40618c
+      internalID: 819781560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_56
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 5380
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62337d51353b7d0499df9cf41f8c8382
+      internalID: 1165822065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_57
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 5380
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b0f749e11fe8ae459cfe14a669c84a9
+      internalID: 1286498430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_58
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 5380
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 150ebe3b2dd367d4c9e740f95c511ff2
+      internalID: 1089769942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_59
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 5380
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d314b5344f79b44cbaa83023a986540
+      internalID: -1357678027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4842
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ef4ce0fb980e9042a94a9579c06de48
+      internalID: 1057976906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_61
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 4842
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3af92b52953ddcf43972d9beb88aa1fb
+      internalID: -959177318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_62
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 4842
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb1b410390b64a241b2406d04ad6961a
+      internalID: -1519354557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_63
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 4842
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21d16da9e4ff3024382a79b5c589eb62
+      internalID: -954021833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_64
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 4842
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 185e2bece4dbd92448eeb1497b692b77
+      internalID: 1748110384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4304
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6e30ba4fab453d4a9960f553e7c0cd8
+      internalID: -831742675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_66
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 4304
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96007a980a765c241b6c30b21bb76c89
+      internalID: -346938767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_67
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 4304
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509df6fae92f3ae4c93bb8b7efc7d62e
+      internalID: -83787779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_68
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 4304
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82134ecbc4c901e4abbda8230a0b9a45
+      internalID: -2102934826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_69
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 4304
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac70da20b0bb97428c8e430e2c35caf
+      internalID: 2145154180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3766
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b80c5ee4af8d5d4cba75a9077af14f6
+      internalID: -134254097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_71
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 3766
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7a8aedbe1034d24bbd78af0615fb7dd
+      internalID: -1442391370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_72
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 3766
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45bacd2a20b71f24bac6f0f3ff15272f
+      internalID: 999637662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_73
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 3766
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3279abcfdfd28a049a5e30968ef87d9b
+      internalID: 1266325367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_74
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 3766
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4785801e156d5544b9a9991f8510aaef
+      internalID: 1095414138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_75
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3228
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69afff18661b867428eff7eda0e10b5e
+      internalID: -1703126184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_76
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 3228
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1677dd5a10dfe084db85fb28557ad4fc
+      internalID: -921494248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_77
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 3228
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c46e306ccaa3e74e8eecf03ffd4c299
+      internalID: -82968738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_78
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 3228
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1b772ad0a4ad544d86837a203860e9a
+      internalID: -1393505694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_79
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 3228
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 666218fa03a873045a1b0dd5948367e9
+      internalID: -989059314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2690
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7587bb6c64c25748bf132332669d9f9
+      internalID: 2078882052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_81
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 2690
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91461354dc92177449c072fe3743ee67
+      internalID: -832668225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_82
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 2690
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dacda5a55cbc034ebaff1b7bc0f46cb
+      internalID: -1286824670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_83
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 2690
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf3cfc9be15a71041a9b39b89ebb4503
+      internalID: 1770581734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_84
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 2690
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f56c8203f989cb4b9cdaca0ad45e5fa
+      internalID: -1480284969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_85
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2152
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de803493d0cd90142865de5767414125
+      internalID: 337766600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_86
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 2152
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df2a394fbc0a1c84abc1c83edf792f32
+      internalID: 2079561069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_87
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 2152
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01f2a28462e93e0429b124156f5a6e3f
+      internalID: -1891595510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_88
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 2152
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a441470c9deac54a9b3213014f9cad3
+      internalID: -182519808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_89
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 2152
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d74ef2d0a161ec4295f8a122786e95c
+      internalID: 1665599141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1614
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ff34417ccf987149a11f7ec1d2fb4d1
+      internalID: 1559045717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_91
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 1614
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e027a1b1c6279704d849bf4bff745fcf
+      internalID: 1888910956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_92
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 1614
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c2121c5c1070404cb7c93e1f1eef54f
+      internalID: 1964593231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_93
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 1614
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a33f23281d7c7c44896fa782861bfc5
+      internalID: 921889971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_94
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 1614
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0efe03afeac6c6543bd571fc33965b72
+      internalID: 525204658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_95
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1076
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509d060bc41488849af13659ccf4f19b
+      internalID: -1285987380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_96
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 1076
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 849197e7002afc44b9045690e0ad18fd
+      internalID: 1070484857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_97
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 1076
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c62ef827420b647429044a6d0e55ece7
+      internalID: 1176083970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_98
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 1076
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3ac4bbfc505f9540a25352fc8a9f805
+      internalID: -1114932949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_99
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 1076
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f83752ed5e8a6704d8b5afcac2962032
+      internalID: -1511908437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 538
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28ae242be6597aa47a99108972904c5b
+      internalID: -80766400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_101
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 538
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9c4a83794cb40d46b654a4f793ac075
+      internalID: -1710208132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_102
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 538
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c752eb20a51a3ec4f949aff554b601d3
+      internalID: -311431864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_103
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 538
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a79e978e238ec943938bf6bd168f3ec
+      internalID: -128092729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_104
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 538
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25e05c9cf6b16b14d984a3e264c34932
+      internalID: 1516198570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_105
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6d5acfebd37e5342aeefa50ab0e9be2
+      internalID: 1630562632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_106
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 0
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e49f474e6bebda4b9fad63038c66344
+      internalID: -297352425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_107
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 0
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5d9af7fea2a56d4bb82fc2c265ae98d
+      internalID: 324313269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_108
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 0
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b16e88bc870d3f84aa886ba44dc69181
+      internalID: -1804262839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire sprite sheet_109
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 0
+        width: 956
+        height: 538
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b6700b29d5099242b836a7e23a19f86
+      internalID: 1670783049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 0cfa0510df7385145bba44efa0501cb1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      fire sprite sheet_0: 290190836
+      fire sprite sheet_1: 993605579
+      fire sprite sheet_10: 1219505469
+      fire sprite sheet_100: -80766400
+      fire sprite sheet_101: -1710208132
+      fire sprite sheet_102: -311431864
+      fire sprite sheet_103: -128092729
+      fire sprite sheet_104: 1516198570
+      fire sprite sheet_105: 1630562632
+      fire sprite sheet_106: -297352425
+      fire sprite sheet_107: 324313269
+      fire sprite sheet_108: -1804262839
+      fire sprite sheet_109: 1670783049
+      fire sprite sheet_11: 2088197839
+      fire sprite sheet_12: 536115201
+      fire sprite sheet_13: -706252446
+      fire sprite sheet_14: 1124214692
+      fire sprite sheet_15: 1246120497
+      fire sprite sheet_16: 977947411
+      fire sprite sheet_17: 1468501267
+      fire sprite sheet_18: 593531496
+      fire sprite sheet_19: 669734221
+      fire sprite sheet_2: 429930641
+      fire sprite sheet_20: -1326213548
+      fire sprite sheet_21: 1828554878
+      fire sprite sheet_22: -1156992600
+      fire sprite sheet_23: -1242665531
+      fire sprite sheet_24: 2026078920
+      fire sprite sheet_25: -658460016
+      fire sprite sheet_26: -1497671025
+      fire sprite sheet_27: 28617420
+      fire sprite sheet_28: 110121394
+      fire sprite sheet_29: -270222860
+      fire sprite sheet_3: 1668714922
+      fire sprite sheet_30: 266836674
+      fire sprite sheet_31: -2080117330
+      fire sprite sheet_32: -1490024167
+      fire sprite sheet_33: -301676070
+      fire sprite sheet_34: -1704052929
+      fire sprite sheet_35: 684988991
+      fire sprite sheet_36: 1726344502
+      fire sprite sheet_37: -925506624
+      fire sprite sheet_38: -2112590472
+      fire sprite sheet_39: 1200425253
+      fire sprite sheet_4: 2000181685
+      fire sprite sheet_40: 902460958
+      fire sprite sheet_41: 1114207679
+      fire sprite sheet_42: -288535877
+      fire sprite sheet_43: -490751296
+      fire sprite sheet_44: -87536593
+      fire sprite sheet_45: -721156740
+      fire sprite sheet_46: -1611953108
+      fire sprite sheet_47: -1634871875
+      fire sprite sheet_48: -1487032080
+      fire sprite sheet_49: -213562779
+      fire sprite sheet_5: 1847799765
+      fire sprite sheet_50: 441591184
+      fire sprite sheet_51: -398459387
+      fire sprite sheet_52: -119695861
+      fire sprite sheet_53: 696589456
+      fire sprite sheet_54: 230427506
+      fire sprite sheet_55: 819781560
+      fire sprite sheet_56: 1165822065
+      fire sprite sheet_57: 1286498430
+      fire sprite sheet_58: 1089769942
+      fire sprite sheet_59: -1357678027
+      fire sprite sheet_6: 1465071458
+      fire sprite sheet_60: 1057976906
+      fire sprite sheet_61: -959177318
+      fire sprite sheet_62: -1519354557
+      fire sprite sheet_63: -954021833
+      fire sprite sheet_64: 1748110384
+      fire sprite sheet_65: -831742675
+      fire sprite sheet_66: -346938767
+      fire sprite sheet_67: -83787779
+      fire sprite sheet_68: -2102934826
+      fire sprite sheet_69: 2145154180
+      fire sprite sheet_7: 1388676618
+      fire sprite sheet_70: -134254097
+      fire sprite sheet_71: -1442391370
+      fire sprite sheet_72: 999637662
+      fire sprite sheet_73: 1266325367
+      fire sprite sheet_74: 1095414138
+      fire sprite sheet_75: -1703126184
+      fire sprite sheet_76: -921494248
+      fire sprite sheet_77: -82968738
+      fire sprite sheet_78: -1393505694
+      fire sprite sheet_79: -989059314
+      fire sprite sheet_8: 147302027
+      fire sprite sheet_80: 2078882052
+      fire sprite sheet_81: -832668225
+      fire sprite sheet_82: -1286824670
+      fire sprite sheet_83: 1770581734
+      fire sprite sheet_84: -1480284969
+      fire sprite sheet_85: 337766600
+      fire sprite sheet_86: 2079561069
+      fire sprite sheet_87: -1891595510
+      fire sprite sheet_88: -182519808
+      fire sprite sheet_89: 1665599141
+      fire sprite sheet_9: -765889763
+      fire sprite sheet_90: 1559045717
+      fire sprite sheet_91: 1888910956
+      fire sprite sheet_92: 1964593231
+      fire sprite sheet_93: 921889971
+      fire sprite sheet_94: 525204658
+      fire sprite sheet_95: -1285987380
+      fire sprite sheet_96: 1070484857
+      fire sprite sheet_97: 1176083970
+      fire sprite sheet_98: -1114932949
+      fire sprite sheet_99: -1511908437
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
